@@ -1,0 +1,3 @@
+claim_id,manuscript_section,exact_claim,scope,assumptions,evidence_run_ids,analysis_script,figure_table,uncertainty,nearest_prior_work,possible_counterexample,status,reviewer
+H1,Methods,Exact eager and query-time and lazy policies agree on structured decisions,Track A,Identical visible evidence and frozen computation,,,,,,Any differing answer or material provenance,PROPOSED,
+H5a,Results,Joint and isolated extraction can differ in grounded outcomes,Track B,Identical ordered eligible evidence and matched inference allowance,,,,,,Precise null or an effect explained by unequal inputs,PROPOSED,

@@ -1,0 +1,16 @@
+name: Protocol fixtures
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+      - name: Check development fixtures offline
+        run: python -I -B -m unittest discover -s tests -v

@@ -1,0 +1,7 @@
+{"doc_version_id":"d1","commit_seq":1,"published_on":"2025-01-02","text":"Org A's limit is 50 units from January 1 through June 30."}
+{"doc_version_id":"d2","commit_seq":2,"published_on":"2025-03-01","text":"Org A plans a new limit of 60 units for July 1."}
+{"doc_version_id":"d3","commit_seq":3,"published_on":"2025-04-02","text":"Org A's January notice was wrong for February 1 through June 30. The limit for that period was 42 units."}
+{"doc_version_id":"d4","commit_seq":4,"published_on":"2025-02-10","text":"Org A's January records show a limit of 50 units in January."}
+{"doc_version_id":"d5","commit_seq":5,"published_on":"2025-06-25","text":"Org A's July plan is canceled."}
+{"doc_version_id":"d6","commit_seq":6,"published_on":"2025-07-02","text":"Org A's limit of 55 units took effect July 1."}
+{"doc_version_id":"d7","commit_seq":7,"published_on":"2025-07-03","text":"Org B published its July office hours."}

@@ -1,0 +1,10 @@
+{"query_id":"q1","status":"ACCEPTED","value":50,"support_sets":[["d1"]]}
+{"query_id":"q2","status":"ACCEPTED","value":42,"support_sets":[["d3"]]}
+{"query_id":"q3","status":"ACCEPTED","value":50,"support_sets":[["d1"]]}
+{"query_id":"q4","status":"ACCEPTED","value":50,"support_sets":[["d1"],["d4"]]}
+{"query_id":"q5","status":"ANNOUNCED","value":60,"support_sets":[["d2"]]}
+{"query_id":"q6","status":"UNKNOWN","value":null,"support_sets":[["d2","d5"]]}
+{"query_id":"q7","status":"UNKNOWN","value":null,"support_sets":[["d1","d2","d5"]]}
+{"query_id":"q8","status":"ACCEPTED","value":55,"support_sets":[["d6"]]}
+{"query_id":"q9","status":"UNKNOWN","value":null,"support_sets":[["d1","d2","d5"]]}
+{"query_id":"q10","status":"ACCEPTED","value":55,"support_sets":[["d6"]]}
