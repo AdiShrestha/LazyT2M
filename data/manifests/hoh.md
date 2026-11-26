@@ -1,0 +1,5 @@
+# HoH acquisition assessment
+
+**Metadata only, 2026-11-26.** The ACL paper points to the authors' repository. Its README links a dataset under `russwest404/HoH-QAs`. No corpus files have been acquired. [ACL paper, p. 6036](https://aclanthology.org/2025.acl-long.301.pdf) · [Authors' repository](https://github.com/0russwest0/HoH) · [Dataset listing](https://huggingface.co/datasets/russwest404/HoH-QAs)
+
+DATA-001 must pin the code and dataset revisions independently, record the native scorer and answer units, distinguish source-text rights from code and annotation licenses, and verify which questions link multiple changes to one lineage. Inspect schema/card metadata before opening any example labels. Restrict example inspection to an explicitly quarantined development lineage or the local synthetic fixture. Verify whether publication and ingestion clocks are observed, inferred or absent. Unsupported temporal modes remain outside native benchmark claims. Record checksums only for actual files received.

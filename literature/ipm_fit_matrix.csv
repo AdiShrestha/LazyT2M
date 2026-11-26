@@ -1,0 +1,6 @@
+id,doi,full_text_status,information_need,retrieval_mechanism,relevance_target,temporal_semantics,evaluation_design,claim_with_locator,overlap,contrast,implication
+J6,10.1016/j.ipm.2015.07.006,Publisher preview only,Implicit temporal intent,Temporal reranking,Topical and temporal match,,,Publisher abstract; full-text check open,Temporal relevance,Our questions explicitly bind a cutoff and target date,Judge target-time applicability separately
+J7,10.1016/j.ipm.2025.104369,Master-plan lead; human full-text audit open,,,,,,,,,
+J8,10.1016/j.ipm.2025.104449,Master-plan lead; human full-text audit open,,,,,,,,,
+J9,10.1016/j.ipm.2026.105186,Master-plan lead; human full-text audit open,,,,,,,,,
+J10,10.1016/j.ipm.2026.104642,Master-plan lead; human full-text audit open,,,,,,,,,

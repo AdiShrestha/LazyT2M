@@ -14,4 +14,4 @@ From this directory, using CPython 3.12.8, run the following command. It uses th
 python3 -I -B -m unittest discover -s tests -v
 ```
 
-The check validates the shape, provenance references and cutoffs of the Appendix B example. The first research milestone is a reviewable gap decision. See the [research questions](research/questions.md) and [protocol](research/protocol.md).
+The check validates the shape, provenance references and cutoffs of the Appendix B example. The first research milestone is a reviewable gap decision. See the [research questions](research/questions.md), [protocol](research/protocol.md), [architecture](docs/architecture.md) and [work board](research/milestones.md).

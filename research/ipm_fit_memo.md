@@ -1,0 +1,9 @@
+# IPM fit at G0
+
+**Prospective audience.** An IR researcher maintaining a versioned collection must select which passages to deliver for a question about a past fact. A systems practitioner must decide which histories merit reprocessing when new evidence arrives. IPM describes original research at the intersection of computing and information science and explicitly includes practitioners among its readers. The author's final fit decision is pending. [Journal description](https://shop.elsevier.com/journals/information-processing-and-management/0306-4573)
+
+**What the reader could learn.** For a fixed target day and evidence budget, a ranker may retrieve the original notice yet omit the clause that later corrected it. Measure whether the full support reaches the reader, whether its structured decision changes when it can extract the two records jointly, and whether caching preserves a correct or erroneous interpretation. Native temporal ranking, final evidence delivered and downstream correctness each receive a separate record. GTE-Rank is a journal lead on temporal intent and ranking. Its relevance target needs comparison with our explicit valid-time and evidence-cutoff judgments. [Campos et al., publisher abstract](https://doi.org/10.1016/j.ipm.2015.07.006)
+
+**Decisive figure proposed.** Plot paired grounded accuracy against total lifecycle cost across preregistered update/read regimes. Label observed and simulated workloads, show interval estimates, and accompany each regime with sufficient-support delivery and the joint/isolated contrast. Plot actual observations only after execution.
+
+**Pass evidence.** Human-verified comparisons with closest recent IPM and non-IPM work, including classical maintenance. Independent readers must articulate the IR decision and a result that would change it. The author-guide register remains open. Repeat with actual findings at G7 before a submission decision.
